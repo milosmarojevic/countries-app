@@ -1,3 +1,3 @@
 # Country App
 
-Application which gives users information about searched countries.
+A small application which gives users information about searched countries.
