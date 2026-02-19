@@ -2,6 +2,7 @@
 import "core-js/stable";
 import "regenerator-runtime/runtime";
 
+console.log("Hello!");
 const inputField = document.querySelector(".input-field");
 const btnSubmit = document.querySelector(".submit-btn");
 const neighboursContainer = document.querySelector(".neighbours-container");
